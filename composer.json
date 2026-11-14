@@ -1,0 +1,47 @@
+{
+    "name": "polygonlab/agent-skills-entreprise-fr",
+    "description": "Skills pour agents IA sur l'entreprise française : SIREN, SIRET, TVA, code APE, NAF 2025, facture électronique.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["agent-skills", "claude-skills", "skills", "ai-agents", "france", "siren", "siret", "facture-electronique", "naf-2025", "code-ape", "tva", "e-invoicing", "factur-x", "plateformes-agreees"],
+    "homepage": "https://github.com/polygonlab-ai/agent-skills-entreprise-fr",
+    "authors": [
+        {
+            "name": "PolygonLab",
+            "email": "contact@polygonlab.ai",
+            "homepage": "https://polygonlab.ai"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/polygonlab-ai/agent-skills-entreprise-fr/issues",
+        "source": "https://github.com/polygonlab-ai/agent-skills-entreprise-fr",
+        "security": "https://github.com/polygonlab-ai/agent-skills-entreprise-fr/security/policy"
+    },
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.3.5",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PolygonLab\\AgentSkillsEntreprise\\Outils\\": "tools/src/",
+            "PolygonLab\\AgentSkillsEntreprise\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "valider": "php tools/valider-skills.php",
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress",
+        "style": "php-cs-fixer fix --dry-run --diff",
+        "style-corriger": "php-cs-fixer fix"
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
